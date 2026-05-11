@@ -64,7 +64,7 @@ The objective of this dashboard is to help businesses monitor sales performance,
 
 ## 📷 Dashboard Preview
 
- 
+ ![Dashboard Preview](Dashbord.png)
 ‰PNG
 
    
